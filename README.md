@@ -1,6 +1,7 @@
-# Olá, eu sou o Cassio 👋
-
-**AI Builder** · Agentes de IA, automação de processos e software em produção · Goiânia, GO
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Cassio Maia, AI Builder: agentes de IA e automação de processos" src="assets/banner-light.svg" width="100%">
+</picture>
 
 Transformo dores de negócio em produtos funcionais em dias, não semanas, unindo orquestração low-code (n8n), Vibe Coding e engenharia de software de verdade.
 
@@ -13,11 +14,10 @@ Transformo dores de negócio em produtos funcionais em dias, não semanas, unind
 
 ## 🧰 Stack
 
-- **Automação:** n8n · Power Automate · Make · Webhooks · APIs REST
-- **IA:** Agentes LLM · Tool Calling · RAG · pgvector · MCP
-- **Código:** Python · Node.js · JavaScript · React · Tailwind
-- **Dados e infra:** PostgreSQL · Supabase · Docker
-- **Vibe Coding:** Cursor · Claude Code · Lovable
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack: n8n, Power Automate, Make, Webhooks, APIs REST, Agentes LLM, Tool Calling, MCP, RAG, pgvector, Python, Node.js, JavaScript, React, Tailwind, PostgreSQL, Supabase, MySQL, Docker, Cursor, Claude Code, Lovable" src="assets/stack-light.svg" width="100%">
+</picture>
 
 ## 📂 Projetos em destaque
 

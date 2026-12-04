@@ -21,9 +21,20 @@ Transformo dores de negócio em produtos funcionais em dias, não semanas, unind
 
 ## 📂 Projetos em destaque
 
+### Automação e agentes de IA (n8n)
+
 | Projeto | Descrição |
 |---|---|
+| [n8n-mcp-agendamento-clinica](https://github.com/maia-cassio/n8n-mcp-agendamento-clinica) | Agente de IA no WhatsApp que agenda, remarca e confirma consultas: MCP Server com 11 tools e gateway com idempotência |
+| [n8n-ura-consulta-protocolos](https://github.com/maia-cassio/n8n-ura-consulta-protocolos) | API para URA com voz sintética: consulta um sistema legado e devolve texto pronto para TTS |
+| [n8n-confirmacao-consulta-feegow](https://github.com/maia-cassio/n8n-confirmacao-consulta-feegow) | Confirmação diária de consultas para várias clínicas: Feegow + MySQL + WhatsApp e URA reversa |
+| [n8n-disparos-whatsapp-eventos](https://github.com/maia-cassio/n8n-disparos-whatsapp-eventos) | Régua de convites e confirmações por WhatsApp com Google Sheets e trava anti-duplicação |
 | [n8n-automacao-agendamento-feegow](https://github.com/maia-cassio/n8n-automacao-agendamento-feegow) | Agendamento de clínicas 100% via WhatsApp com n8n + API da Feegow |
+
+### Desenvolvimento web
+
+| Projeto | Descrição |
+|---|---|
 | [Know-Your-Fans](https://github.com/maia-cassio/Know-Your-Fans) | Plataforma de dados de fãs de e-sports (Flask + React + PostgreSQL) |
 | [ChatWeb-Furia](https://github.com/maia-cassio/ChatWeb-Furia) | Hub interativo com chatbot para fãs da FURIA |
 | [Portifolio](https://github.com/maia-cassio/Portifolio) | Meu portfólio profissional |
